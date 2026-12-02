@@ -1,0 +1,3 @@
+# Coding agent instructions
+
+Read README.md and docs/ first. Keep Python modules small and testable. Never fabricate ASR results; distinguish test doubles, illustrative output and measured inference. Do not commit keys, private recordings, transcripts or model weights. Maintain the no-retention design, and explicitly document changes to data handling. Run pytest after every change. Start with a real-model smoke test and dependency lock, then the benchmark harness. Do not add a paid API, public deployment or training job without owner approval. Document licenses and limitations. Preserve the current API contract unless changes are documented and tested.
